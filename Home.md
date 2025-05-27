@@ -2,7 +2,7 @@
 
 _Ett lösenordshanteringssystem byggt med mikroservice-arkitektur_
 
-![image.png](uploads/674c640947e5f54c94dd0c8c05c08e8d/image.png){width=456 height=231}
+![image.png](uploads/674c640947e5f54c94dd0c8c05c08e8d/image.png)
 
 ## Projektöversikt
 
@@ -30,7 +30,7 @@ Timelock löser problemet med att säkert hantera och lagra lösenord genom att 
 
 ## Systemarkitektur
 
-![image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png){width=513 height=341}
+![image.png](uploads/fc77f643bcdfc0b39a91002f99526121/image.png)
 
 ---
 
